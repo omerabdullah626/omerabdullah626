@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="186" viewBox="0 0 540 186" role="img" aria-label="omer.service status">
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 13.5px;
+      fill: #24292f;
+      white-space: pre;
+    }
+    .muted { fill: #57606a; }
+    .accent { fill: #0969da; }
+    .green { fill: #1a7f37; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .muted { fill: #8b949e; }
+      .accent { fill: #58a6ff; }
+      .green { fill: #3fb950; }
+    }
+  </style>
+
+  <text x="16" y="24"><tspan class="accent">omer@github</tspan><tspan class="muted">:~$</tspan> systemctl status omer.service</text>
+  <text x="16" y="48"><tspan class="green">●</tspan> omer.service <tspan class="muted">- Unity, C++, Networks &amp; Cloud</tspan></text>
+  <text x="16" y="72"><tspan class="muted">   Active :</tspan> running <tspan class="muted">(caffeine-powered)</tspan></text>
+  <text x="16" y="94"><tspan class="muted">   Engine :</tspan> Unity <tspan class="muted">(breaking physics at 60fps)</tspan></text>
+  <text x="16" y="116"><tspan class="muted">   Memory :</tspan> C++ <tspan class="muted">(leaking with style)</tspan></text>
+  <text x="16" y="138"><tspan class="muted">  Network :</tspan> 127.0.0.1 <tspan class="muted">— no place like home</tspan></text>
+  <text x="16" y="160"><tspan class="muted">   Docker :</tspan> "works on my machine" <tspan class="muted">-&gt;</tspan> shipped</text>
+  <text x="16" y="182"><tspan class="muted">      AWS :</tspan> watching the billing dashboard</text>
+</svg>
