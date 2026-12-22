@@ -9,14 +9,14 @@
 </div>
 
 ```text
-omer@github:~$ neofetch --profile
-----------------------------------------
-Host      : github.com/omerabdullah626
-Focus     : Game Dev · Networking · Cloud
-Engines   : Unity
-Languages : C++ · C#
-Infra     : AWS · Docker · Linux
-----------------------------------------
+omer@github:~$ systemctl status omer.service
+● omer.service - Unity, C++, Networks & Cloud
+   Active: running (caffeine-powered)
+   Engine: Unity (breaking physics at 60fps)
+   Memory: C++ (leaking with style)
+  Network: 127.0.0.1 — no place like home
+   Docker: "works on my machine" -> shipped
+      AWS: watching the billing dashboard
 ```
 
 <div align="center">
