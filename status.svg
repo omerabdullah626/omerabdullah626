@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="186" viewBox="0 0 540 186" role="img" aria-label="omer.service status">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="186" viewBox="0 0 580 186" role="img" aria-label="omerabdullah626.service status">
   <style>
     text {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
@@ -17,8 +17,8 @@
     }
   </style>
 
-  <text x="16" y="24"><tspan class="accent">omer@github</tspan><tspan class="muted">:~$</tspan> systemctl status omer.service</text>
-  <text x="16" y="48"><tspan class="green">●</tspan> omer.service <tspan class="muted">- Unity, C++, Networks &amp; Cloud</tspan></text>
+  <text x="16" y="24"><tspan class="accent">omerabdullah626@github</tspan><tspan class="muted">:~$</tspan> systemctl status omerabdullah626.service</text>
+  <text x="16" y="48"><tspan class="green">●</tspan> omerabdullah626.service <tspan class="muted">- Unity, C++, Networks &amp; Cloud</tspan></text>
   <text x="16" y="72"><tspan class="muted">   Active :</tspan> running <tspan class="muted">(caffeine-powered)</tspan></text>
   <text x="16" y="94"><tspan class="muted">   Engine :</tspan> Unity <tspan class="muted">(breaking physics at 60fps)</tspan></text>
   <text x="16" y="116"><tspan class="muted">   Memory :</tspan> C++ <tspan class="muted">(leaking with style)</tspan></text>
