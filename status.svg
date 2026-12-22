@@ -18,9 +18,9 @@
   </style>
 
   <text x="16" y="24"><tspan class="accent">omerabdullah626@github</tspan><tspan class="muted">:~$</tspan> systemctl status omerabdullah626.service</text>
-  <text x="16" y="48"><tspan class="green">●</tspan> omerabdullah626.service <tspan class="muted">- Unity, C++, Networks &amp; Cloud</tspan></text>
+  <text x="16" y="48"><tspan class="green">●</tspan> omerabdullah626.service <tspan class="muted">- Unity (C#), C++, Networks &amp; Cloud</tspan></text>
   <text x="16" y="72"><tspan class="muted">   Active :</tspan> running <tspan class="muted">(caffeine-powered)</tspan></text>
-  <text x="16" y="94"><tspan class="muted">   Engine :</tspan> Unity <tspan class="muted">(breaking physics at 60fps)</tspan></text>
+  <text x="16" y="94"><tspan class="muted">   Engine :</tspan> Unity · C# <tspan class="muted">(breaking physics at 60fps)</tspan></text>
   <text x="16" y="116"><tspan class="muted">   Memory :</tspan> C++ <tspan class="muted">(leaking with style)</tspan></text>
   <text x="16" y="138"><tspan class="muted">  Network :</tspan> 127.0.0.1 <tspan class="muted">— no place like home</tspan></text>
   <text x="16" y="160"><tspan class="muted">   Docker :</tspan> "works on my machine" <tspan class="muted">-&gt;</tspan> shipped</text>
